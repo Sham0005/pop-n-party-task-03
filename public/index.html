@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Manage PoP N Party event bookings">
+  <title>PoP N Party | Event Manager</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="brand" href="#"><span class="mark">P<span>P</span></span> PoP N <b>Party</b></a><span class="tag">EVENT BOOKING MANAGER</span></header>
+<main>
+  <section class="intro"><p class="eyebrow">YOUR MOMENT. OUR MAGIC.</p><h1>Event <em>bookings</em></h1><p>Manage your celebrations in one place.</p></section>
+  <section class="panel">
+    <div class="heading"><div><p class="eyebrow">BOOKING DETAILS</p><h2 id="form-title">Add a new event</h2></div><span class="badge">● SQLite database</span></div>
+    <form id="event-form">
+      <div class="grid">
+        <label>Customer name<input id="customerName" maxlength="80" required placeholder="e.g. Sham Sundhar"></label>
+        <label>Event type<select id="eventType" required><option value="">Choose event type</option><option>Wedding</option><option>Birthday</option><option>Corporate Event</option><option>Engagement</option><option>Reception</option><option>Other</option></select></label>
+        <label>Event date<input id="eventDate" type="date" required></label>
+        <label>Location<input id="location" maxlength="100" required placeholder="e.g. Salem"></label>
+      </div>
+      <div class="actions"><button class="primary" id="submit-button">Save event</button><button class="secondary" id="cancel-button" type="button" hidden>Cancel edit</button><span id="message" role="status"></span></div>
+    </form>
+  </section>
+  <section class="events"><div class="heading"><div><p class="eyebrow">YOUR SCHEDULE</p><h2>Saved events <span id="count">0</span></h2></div><button class="secondary" id="refresh">Refresh ↻</button></div><div id="list"><p class="empty">Loading events…</p></div></section>
+</main><footer>© 2026 PoP N Party · Made for memorable moments.</footer><script src="app.js"></script>
+</body></html>
